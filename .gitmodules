@@ -1,0 +1,3 @@
+[submodule "async-distributed-adaptation"]
+	path = async-distributed-adaptation
+	url = https://github.com/Gary20011207/async-distributed-adaptation
